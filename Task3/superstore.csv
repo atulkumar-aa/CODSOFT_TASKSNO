@@ -1,0 +1,11 @@
+Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Postal Code,Region,Product ID,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit
+1,CA-2023-100001,2023-01-02,2023-01-05,Second Class,CG-1001,Customer A,Consumer,India,Delhi,Delhi,110001,North,FUR-CH-1001,Furniture,Chairs,Office Chair,539.43,5,0.20,26.97
+2,CA-2023-100002,2023-01-03,2023-01-06,Second Class,CG-1002,Customer B,Corporate,India,Mumbai,Maharashtra,400001,West,FUR-CH-1002,Furniture,Chairs,Office Chair,982.65,3,0.20,49.13
+3,CA-2023-100003,2023-01-04,2023-01-07,Second Class,CG-1003,Customer C,Consumer,India,Bengaluru,Karnataka,560001,South,OFF-BI-1003,Office Supplies,Binders,Binder,506.31,4,0.20,25.32
+4,CA-2023-100004,2023-01-05,2023-01-08,Second Class,CG-1004,Customer D,Home Office,India,Chennai,Tamil Nadu,600001,South,TEC-PH-1004,Technology,Phones,Smartphone,714.14,3,0.00,107.12
+5,CA-2023-100005,2023-01-06,2023-01-09,Second Class,CG-1005,Customer E,Consumer,India,Kolkata,West Bengal,700001,East,FUR-CH-1005,Furniture,Chairs,Office Chair,265.25,4,0.20,13.26
+6,CA-2023-100006,2023-01-07,2023-01-10,Standard Class,CG-1006,Customer F,Corporate,India,Hyderabad,Telangana,500001,South,TEC-LA-1006,Technology,Laptops,Laptop,1250.50,2,0.10,220.40
+7,CA-2023-100007,2023-01-08,2023-01-11,First Class,CG-1007,Customer G,Consumer,India,Pune,Maharashtra,411001,West,OFF-ST-1007,Office Supplies,Storage,Storage Box,320.00,6,0.15,45.00
+8,CA-2023-100008,2023-01-09,2023-01-12,Second Class,CG-1008,Customer H,Home Office,India,Jaipur,Rajasthan,302001,North,TEC-AC-1008,Technology,Accessories,Mouse,180.75,8,0.05,60.20
+9,CA-2023-100009,2023-01-10,2023-01-13,Standard Class,CG-1009,Customer I,Consumer,India,Lucknow,Uttar Pradesh,226001,North,OFF-PA-1009,Office Supplies,Paper,A4 Paper,95.50,10,0.00,20.10
+10,CA-2023-100010,2023-01-11,2023-01-14,Second Class,CG-1010,Customer J,Corporate,India,Ahmedabad,Gujarat,380001,West,TEC-PR-1010,Technology,Printers,Laser Printer,890.00,1,0.10,140.00
