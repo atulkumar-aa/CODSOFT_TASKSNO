@@ -1,0 +1,101 @@
+Row ID,Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Postal Code,Region,Product ID,Category,Sub-Category,Product Name,Sales,Quantity,Discount,Profit,Month
+1,CA-2023-100001,2023-01-02,2023-01-05,Second Class,CG-1001,Customer 1,Consumer,United States,Dallas,Texas,75001,Central,PID-1,Furniture,Chairs,Office Chair,539.43,5,0.2,26.97,2023-01
+2,CA-2023-100002,2023-01-03,2023-01-06,Second Class,CG-1002,Customer 2,Consumer,United States,Los Angeles,California,90001,West,PID-2,Furniture,Chairs,Office Chair,982.65,3,0.2,49.13,2023-01
+3,CA-2023-100003,2023-01-04,2023-01-07,Second Class,CG-1003,Customer 3,Consumer,United States,Dallas,Texas,75001,Central,PID-3,Office Supplies,Binders,Binder,506.31,4,0.2,25.32,2023-01
+4,CA-2023-100004,2023-01-05,2023-01-08,Second Class,CG-1004,Customer 4,Consumer,United States,Dallas,Texas,75001,Central,PID-4,Technology,Phones,Smartphone,714.14,3,0.0,107.12,2023-01
+5,CA-2023-100005,2023-01-06,2023-01-09,Second Class,CG-1005,Customer 5,Consumer,United States,Los Angeles,California,90001,West,PID-5,Furniture,Chairs,Office Chair,265.25,4,0.2,13.26,2023-01
+6,CA-2023-100006,2023-01-07,2023-01-10,Second Class,CG-1006,Customer 6,Consumer,United States,New York,New York,10001,East,PID-6,Furniture,Chairs,Office Chair,632.85,4,0.2,31.64,2023-01
+7,CA-2023-100007,2023-01-08,2023-01-11,Second Class,CG-1007,Customer 7,Consumer,United States,Los Angeles,California,90001,West,PID-7,Office Supplies,Binders,Binder,537.61,2,0.2,26.88,2023-01
+8,CA-2023-100008,2023-01-09,2023-01-12,Second Class,CG-1008,Customer 8,Consumer,United States,New York,New York,10001,East,PID-8,Technology,Phones,Smartphone,317.21,2,0.1,31.72,2023-01
+9,CA-2023-100009,2023-01-10,2023-01-13,Second Class,CG-1009,Customer 9,Consumer,United States,Dallas,Texas,75001,Central,PID-9,Technology,Phones,Smartphone,621.69,5,0.1,62.17,2023-01
+10,CA-2023-100010,2023-01-11,2023-01-14,Second Class,CG-1010,Customer 10,Consumer,United States,Dallas,Texas,75001,Central,PID-10,Technology,Phones,Smartphone,571.01,3,0.1,57.1,2023-01
+11,CA-2023-100011,2023-01-12,2023-01-15,Second Class,CG-1011,Customer 11,Consumer,United States,Dallas,Texas,75001,Central,PID-11,Office Supplies,Binders,Binder,584.1,3,0.1,58.41,2023-01
+12,CA-2023-100012,2023-01-13,2023-01-16,Second Class,CG-1012,Customer 12,Consumer,United States,Dallas,Texas,75001,Central,PID-12,Office Supplies,Binders,Binder,872.05,4,0.2,43.6,2023-01
+13,CA-2023-100013,2023-01-14,2023-01-17,Second Class,CG-1013,Customer 13,Consumer,United States,New York,New York,10001,East,PID-13,Technology,Phones,Smartphone,869.27,3,0.2,43.46,2023-01
+14,CA-2023-100014,2023-01-15,2023-01-18,Second Class,CG-1014,Customer 14,Consumer,United States,Los Angeles,California,90001,West,PID-14,Furniture,Chairs,Office Chair,516.38,5,0.1,51.64,2023-01
+15,CA-2023-100015,2023-01-16,2023-01-19,Second Class,CG-1015,Customer 15,Consumer,United States,Los Angeles,California,90001,West,PID-15,Technology,Phones,Smartphone,402.14,2,0.1,40.21,2023-01
+16,CA-2023-100016,2023-01-17,2023-01-20,Second Class,CG-1016,Customer 16,Consumer,United States,Dallas,Texas,75001,Central,PID-16,Furniture,Chairs,Office Chair,166.95,4,0.2,8.35,2023-01
+17,CA-2023-100017,2023-01-18,2023-01-21,Second Class,CG-1017,Customer 17,Consumer,United States,Los Angeles,California,90001,West,PID-17,Office Supplies,Binders,Binder,735.08,4,0.0,110.26,2023-01
+18,CA-2023-100018,2023-01-19,2023-01-22,Second Class,CG-1018,Customer 18,Consumer,United States,Dallas,Texas,75001,Central,PID-18,Technology,Phones,Smartphone,97.43,3,0.0,14.61,2023-01
+19,CA-2023-100019,2023-01-20,2023-01-23,Second Class,CG-1019,Customer 19,Consumer,United States,Dallas,Texas,75001,Central,PID-19,Office Supplies,Binders,Binder,962.3,3,0.1,96.23,2023-01
+20,CA-2023-100020,2023-01-21,2023-01-24,Second Class,CG-1020,Customer 20,Consumer,United States,Dallas,Texas,75001,Central,PID-20,Office Supplies,Binders,Binder,885.61,3,0.1,88.56,2023-01
+21,CA-2023-100021,2023-01-22,2023-01-25,Second Class,CG-1021,Customer 21,Consumer,United States,Los Angeles,California,90001,West,PID-21,Furniture,Chairs,Office Chair,738.57,5,0.1,73.86,2023-01
+22,CA-2023-100022,2023-01-23,2023-01-26,Second Class,CG-1022,Customer 22,Consumer,United States,Los Angeles,California,90001,West,PID-22,Technology,Phones,Smartphone,930.87,2,0.1,93.09,2023-01
+23,CA-2023-100023,2023-01-24,2023-01-27,Second Class,CG-1023,Customer 23,Consumer,United States,New York,New York,10001,East,PID-23,Furniture,Chairs,Office Chair,280.16,1,0.2,14.01,2023-01
+24,CA-2023-100024,2023-01-25,2023-01-28,Second Class,CG-1024,Customer 24,Consumer,United States,Los Angeles,California,90001,West,PID-24,Office Supplies,Binders,Binder,23.39,5,0.1,2.34,2023-01
+25,CA-2023-100025,2023-01-26,2023-01-29,Second Class,CG-1025,Customer 25,Consumer,United States,Los Angeles,California,90001,West,PID-25,Office Supplies,Binders,Binder,451.31,1,0.1,45.13,2023-01
+26,CA-2023-100026,2023-01-27,2023-01-30,Second Class,CG-1026,Customer 26,Consumer,United States,New York,New York,10001,East,PID-26,Technology,Phones,Smartphone,408.72,4,0.1,40.87,2023-01
+27,CA-2023-100027,2023-01-28,2023-01-31,Second Class,CG-1027,Customer 27,Consumer,United States,New York,New York,10001,East,PID-27,Technology,Phones,Smartphone,912.06,2,0.2,45.6,2023-01
+28,CA-2023-100028,2023-01-29,2023-02-01,Second Class,CG-1028,Customer 28,Consumer,United States,New York,New York,10001,East,PID-28,Technology,Phones,Smartphone,709.12,1,0.2,35.46,2023-01
+29,CA-2023-100029,2023-01-30,2023-02-02,Second Class,CG-1029,Customer 29,Consumer,United States,New York,New York,10001,East,PID-29,Technology,Phones,Smartphone,112.69,4,0.1,11.27,2023-01
+30,CA-2023-100030,2023-01-31,2023-02-03,Second Class,CG-1030,Customer 30,Consumer,United States,Dallas,Texas,75001,Central,PID-30,Technology,Phones,Smartphone,380.71,5,0.0,57.11,2023-01
+31,CA-2023-100031,2023-02-01,2023-02-04,Second Class,CG-1031,Customer 31,Consumer,United States,New York,New York,10001,East,PID-31,Office Supplies,Binders,Binder,968.11,4,0.1,96.81,2023-02
+32,CA-2023-100032,2023-02-02,2023-02-05,Second Class,CG-1032,Customer 32,Consumer,United States,New York,New York,10001,East,PID-32,Furniture,Chairs,Office Chair,52.07,4,0.1,5.21,2023-02
+33,CA-2023-100033,2023-02-03,2023-02-06,Second Class,CG-1033,Customer 33,Consumer,United States,Los Angeles,California,90001,West,PID-33,Furniture,Chairs,Office Chair,404.81,2,0.1,40.48,2023-02
+34,CA-2023-100034,2023-02-04,2023-02-07,Second Class,CG-1034,Customer 34,Consumer,United States,New York,New York,10001,East,PID-34,Office Supplies,Binders,Binder,290.42,4,0.0,43.56,2023-02
+35,CA-2023-100035,2023-02-05,2023-02-08,Second Class,CG-1035,Customer 35,Consumer,United States,Dallas,Texas,75001,Central,PID-35,Technology,Phones,Smartphone,861.61,5,0.1,86.16,2023-02
+36,CA-2023-100036,2023-02-06,2023-02-09,Second Class,CG-1036,Customer 36,Consumer,United States,Los Angeles,California,90001,West,PID-36,Furniture,Chairs,Office Chair,976.27,4,0.0,146.44,2023-02
+37,CA-2023-100037,2023-02-07,2023-02-10,Second Class,CG-1037,Customer 37,Consumer,United States,Los Angeles,California,90001,West,PID-37,Office Supplies,Binders,Binder,491.91,2,0.0,73.79,2023-02
+38,CA-2023-100038,2023-02-08,2023-02-11,Second Class,CG-1038,Customer 38,Consumer,United States,New York,New York,10001,East,PID-38,Office Supplies,Binders,Binder,51.95,1,0.1,5.2,2023-02
+39,CA-2023-100039,2023-02-09,2023-02-12,Second Class,CG-1039,Customer 39,Consumer,United States,New York,New York,10001,East,PID-39,Technology,Phones,Smartphone,698.99,4,0.1,69.9,2023-02
+40,CA-2023-100040,2023-02-10,2023-02-13,Second Class,CG-1040,Customer 40,Consumer,United States,Dallas,Texas,75001,Central,PID-40,Office Supplies,Binders,Binder,216.73,3,0.0,32.51,2023-02
+41,CA-2023-100041,2023-02-11,2023-02-14,Second Class,CG-1041,Customer 41,Consumer,United States,Los Angeles,California,90001,West,PID-41,Technology,Phones,Smartphone,442.59,3,0.2,22.13,2023-02
+42,CA-2023-100042,2023-02-12,2023-02-15,Second Class,CG-1042,Customer 42,Consumer,United States,Los Angeles,California,90001,West,PID-42,Office Supplies,Binders,Binder,886.7,1,0.2,44.33,2023-02
+43,CA-2023-100043,2023-02-13,2023-02-16,Second Class,CG-1043,Customer 43,Consumer,United States,New York,New York,10001,East,PID-43,Furniture,Chairs,Office Chair,653.78,2,0.2,32.69,2023-02
+44,CA-2023-100044,2023-02-14,2023-02-17,Second Class,CG-1044,Customer 44,Consumer,United States,Los Angeles,California,90001,West,PID-44,Furniture,Chairs,Office Chair,167.26,1,0.1,16.73,2023-02
+45,CA-2023-100045,2023-02-15,2023-02-18,Second Class,CG-1045,Customer 45,Consumer,United States,Dallas,Texas,75001,Central,PID-45,Technology,Phones,Smartphone,323.21,1,0.2,16.16,2023-02
+46,CA-2023-100046,2023-02-16,2023-02-19,Second Class,CG-1046,Customer 46,Consumer,United States,Los Angeles,California,90001,West,PID-46,Furniture,Chairs,Office Chair,801.93,1,0.1,80.19,2023-02
+47,CA-2023-100047,2023-02-17,2023-02-20,Second Class,CG-1047,Customer 47,Consumer,United States,New York,New York,10001,East,PID-47,Furniture,Chairs,Office Chair,430.42,2,0.1,43.04,2023-02
+48,CA-2023-100048,2023-02-18,2023-02-21,Second Class,CG-1048,Customer 48,Consumer,United States,Dallas,Texas,75001,Central,PID-48,Furniture,Chairs,Office Chair,373.35,2,0.0,56.0,2023-02
+49,CA-2023-100049,2023-02-19,2023-02-22,Second Class,CG-1049,Customer 49,Consumer,United States,Dallas,Texas,75001,Central,PID-49,Office Supplies,Binders,Binder,328.28,5,0.0,49.24,2023-02
+50,CA-2023-100050,2023-02-20,2023-02-23,Second Class,CG-1050,Customer 50,Consumer,United States,Los Angeles,California,90001,West,PID-50,Furniture,Chairs,Office Chair,265.81,1,0.0,39.87,2023-02
+51,CA-2023-100051,2023-02-21,2023-02-24,Second Class,CG-1051,Customer 51,Consumer,United States,New York,New York,10001,East,PID-51,Office Supplies,Binders,Binder,673.63,2,0.2,33.68,2023-02
+52,CA-2023-100052,2023-02-22,2023-02-25,Second Class,CG-1052,Customer 52,Consumer,United States,New York,New York,10001,East,PID-52,Office Supplies,Binders,Binder,903.8,5,0.0,135.57,2023-02
+53,CA-2023-100053,2023-02-23,2023-02-26,Second Class,CG-1053,Customer 53,Consumer,United States,New York,New York,10001,East,PID-53,Technology,Phones,Smartphone,594.9,5,0.1,59.49,2023-02
+54,CA-2023-100054,2023-02-24,2023-02-27,Second Class,CG-1054,Customer 54,Consumer,United States,New York,New York,10001,East,PID-54,Office Supplies,Binders,Binder,308.64,5,0.0,46.3,2023-02
+55,CA-2023-100055,2023-02-25,2023-02-28,Second Class,CG-1055,Customer 55,Consumer,United States,Dallas,Texas,75001,Central,PID-55,Furniture,Chairs,Office Chair,155.44,1,0.1,15.54,2023-02
+56,CA-2023-100056,2023-02-26,2023-03-01,Second Class,CG-1056,Customer 56,Consumer,United States,New York,New York,10001,East,PID-56,Technology,Phones,Smartphone,581.66,4,0.0,87.25,2023-02
+57,CA-2023-100057,2023-02-27,2023-03-02,Second Class,CG-1057,Customer 57,Consumer,United States,Los Angeles,California,90001,West,PID-57,Technology,Phones,Smartphone,409.25,2,0.0,61.39,2023-02
+58,CA-2023-100058,2023-02-28,2023-03-03,Second Class,CG-1058,Customer 58,Consumer,United States,Dallas,Texas,75001,Central,PID-58,Furniture,Chairs,Office Chair,135.71,3,0.1,13.57,2023-02
+59,CA-2023-100059,2023-03-01,2023-03-04,Second Class,CG-1059,Customer 59,Consumer,United States,Dallas,Texas,75001,Central,PID-59,Technology,Phones,Smartphone,488.02,4,0.2,24.4,2023-03
+60,CA-2023-100060,2023-03-02,2023-03-05,Second Class,CG-1060,Customer 60,Consumer,United States,Dallas,Texas,75001,Central,PID-60,Furniture,Chairs,Office Chair,214.24,4,0.0,32.14,2023-03
+61,CA-2023-100061,2023-03-03,2023-03-06,Second Class,CG-1061,Customer 61,Consumer,United States,Los Angeles,California,90001,West,PID-61,Office Supplies,Binders,Binder,897.88,5,0.2,44.89,2023-03
+62,CA-2023-100062,2023-03-04,2023-03-07,Second Class,CG-1062,Customer 62,Consumer,United States,New York,New York,10001,East,PID-62,Furniture,Chairs,Office Chair,605.77,3,0.0,90.87,2023-03
+63,CA-2023-100063,2023-03-05,2023-03-08,Second Class,CG-1063,Customer 63,Consumer,United States,Los Angeles,California,90001,West,PID-63,Office Supplies,Binders,Binder,688.62,3,0.0,103.29,2023-03
+64,CA-2023-100064,2023-03-06,2023-03-09,Second Class,CG-1064,Customer 64,Consumer,United States,Los Angeles,California,90001,West,PID-64,Technology,Phones,Smartphone,569.35,1,0.1,56.93,2023-03
+65,CA-2023-100065,2023-03-07,2023-03-10,Second Class,CG-1065,Customer 65,Consumer,United States,New York,New York,10001,East,PID-65,Technology,Phones,Smartphone,486.37,1,0.0,72.96,2023-03
+66,CA-2023-100066,2023-03-08,2023-03-11,Second Class,CG-1066,Customer 66,Consumer,United States,Los Angeles,California,90001,West,PID-66,Office Supplies,Binders,Binder,841.45,4,0.2,42.07,2023-03
+67,CA-2023-100067,2023-03-09,2023-03-12,Second Class,CG-1067,Customer 67,Consumer,United States,Los Angeles,California,90001,West,PID-67,Furniture,Chairs,Office Chair,20.55,1,0.0,3.08,2023-03
+68,CA-2023-100068,2023-03-10,2023-03-13,Second Class,CG-1068,Customer 68,Consumer,United States,Los Angeles,California,90001,West,PID-68,Office Supplies,Binders,Binder,180.22,5,0.1,18.02,2023-03
+69,CA-2023-100069,2023-03-11,2023-03-14,Second Class,CG-1069,Customer 69,Consumer,United States,Los Angeles,California,90001,West,PID-69,Office Supplies,Binders,Binder,614.34,3,0.1,61.43,2023-03
+70,CA-2023-100070,2023-03-12,2023-03-15,Second Class,CG-1070,Customer 70,Consumer,United States,New York,New York,10001,East,PID-70,Office Supplies,Binders,Binder,87.72,4,0.0,13.16,2023-03
+71,CA-2023-100071,2023-03-13,2023-03-16,Second Class,CG-1071,Customer 71,Consumer,United States,New York,New York,10001,East,PID-71,Technology,Phones,Smartphone,538.9,1,0.2,26.94,2023-03
+72,CA-2023-100072,2023-03-14,2023-03-17,Second Class,CG-1072,Customer 72,Consumer,United States,New York,New York,10001,East,PID-72,Office Supplies,Binders,Binder,287.93,1,0.2,14.4,2023-03
+73,CA-2023-100073,2023-03-15,2023-03-18,Second Class,CG-1073,Customer 73,Consumer,United States,New York,New York,10001,East,PID-73,Technology,Phones,Smartphone,79.76,2,0.2,3.99,2023-03
+74,CA-2023-100074,2023-03-16,2023-03-19,Second Class,CG-1074,Customer 74,Consumer,United States,Dallas,Texas,75001,Central,PID-74,Technology,Phones,Smartphone,341.26,4,0.1,34.13,2023-03
+75,CA-2023-100075,2023-03-17,2023-03-20,Second Class,CG-1075,Customer 75,Consumer,United States,Los Angeles,California,90001,West,PID-75,Furniture,Chairs,Office Chair,480.01,4,0.1,48.0,2023-03
+76,CA-2023-100076,2023-03-18,2023-03-21,Second Class,CG-1076,Customer 76,Consumer,United States,Los Angeles,California,90001,West,PID-76,Office Supplies,Binders,Binder,866.28,5,0.0,129.94,2023-03
+77,CA-2023-100077,2023-03-19,2023-03-22,Second Class,CG-1077,Customer 77,Consumer,United States,Los Angeles,California,90001,West,PID-77,Office Supplies,Binders,Binder,400.57,1,0.1,40.06,2023-03
+78,CA-2023-100078,2023-03-20,2023-03-23,Second Class,CG-1078,Customer 78,Consumer,United States,Dallas,Texas,75001,Central,PID-78,Office Supplies,Binders,Binder,926.09,1,0.1,92.61,2023-03
+79,CA-2023-100079,2023-03-21,2023-03-24,Second Class,CG-1079,Customer 79,Consumer,United States,Dallas,Texas,75001,Central,PID-79,Technology,Phones,Smartphone,821.05,1,0.1,82.1,2023-03
+80,CA-2023-100080,2023-03-22,2023-03-25,Second Class,CG-1080,Customer 80,Consumer,United States,Dallas,Texas,75001,Central,PID-80,Furniture,Chairs,Office Chair,932.93,4,0.1,93.29,2023-03
+81,CA-2023-100081,2023-03-23,2023-03-26,Second Class,CG-1081,Customer 81,Consumer,United States,Dallas,Texas,75001,Central,PID-81,Technology,Phones,Smartphone,324.27,4,0.2,16.21,2023-03
+82,CA-2023-100082,2023-03-24,2023-03-27,Second Class,CG-1082,Customer 82,Consumer,United States,New York,New York,10001,East,PID-82,Furniture,Chairs,Office Chair,435.67,4,0.1,43.57,2023-03
+83,CA-2023-100083,2023-03-25,2023-03-28,Second Class,CG-1083,Customer 83,Consumer,United States,Los Angeles,California,90001,West,PID-83,Technology,Phones,Smartphone,464.69,3,0.0,69.7,2023-03
+84,CA-2023-100084,2023-03-26,2023-03-29,Second Class,CG-1084,Customer 84,Consumer,United States,Dallas,Texas,75001,Central,PID-84,Office Supplies,Binders,Binder,266.25,5,0.0,39.94,2023-03
+85,CA-2023-100085,2023-03-27,2023-03-30,Second Class,CG-1085,Customer 85,Consumer,United States,Los Angeles,California,90001,West,PID-85,Technology,Phones,Smartphone,142.83,2,0.2,7.14,2023-03
+86,CA-2023-100086,2023-03-28,2023-03-31,Second Class,CG-1086,Customer 86,Consumer,United States,Los Angeles,California,90001,West,PID-86,Furniture,Chairs,Office Chair,381.77,3,0.0,57.27,2023-03
+87,CA-2023-100087,2023-03-29,2023-04-01,Second Class,CG-1087,Customer 87,Consumer,United States,Dallas,Texas,75001,Central,PID-87,Technology,Phones,Smartphone,744.56,5,0.1,74.46,2023-03
+88,CA-2023-100088,2023-03-30,2023-04-02,Second Class,CG-1088,Customer 88,Consumer,United States,Dallas,Texas,75001,Central,PID-88,Furniture,Chairs,Office Chair,475.73,5,0.1,47.57,2023-03
+89,CA-2023-100089,2023-03-31,2023-04-03,Second Class,CG-1089,Customer 89,Consumer,United States,Los Angeles,California,90001,West,PID-89,Furniture,Chairs,Office Chair,875.38,3,0.1,87.54,2023-03
+90,CA-2023-100090,2023-04-01,2023-04-04,Second Class,CG-1090,Customer 90,Consumer,United States,Los Angeles,California,90001,West,PID-90,Furniture,Chairs,Office Chair,116.01,3,0.2,5.8,2023-04
+91,CA-2023-100091,2023-04-02,2023-04-05,Second Class,CG-1091,Customer 91,Consumer,United States,Los Angeles,California,90001,West,PID-91,Technology,Phones,Smartphone,953.65,1,0.1,95.36,2023-04
+92,CA-2023-100092,2023-04-03,2023-04-06,Second Class,CG-1092,Customer 92,Consumer,United States,Los Angeles,California,90001,West,PID-92,Technology,Phones,Smartphone,540.19,4,0.1,54.02,2023-04
+93,CA-2023-100093,2023-04-04,2023-04-07,Second Class,CG-1093,Customer 93,Consumer,United States,Los Angeles,California,90001,West,PID-93,Furniture,Chairs,Office Chair,241.25,1,0.2,12.06,2023-04
+94,CA-2023-100094,2023-04-05,2023-04-08,Second Class,CG-1094,Customer 94,Consumer,United States,Los Angeles,California,90001,West,PID-94,Furniture,Chairs,Office Chair,131.38,1,0.2,6.57,2023-04
+95,CA-2023-100095,2023-04-06,2023-04-09,Second Class,CG-1095,Customer 95,Consumer,United States,Dallas,Texas,75001,Central,PID-95,Technology,Phones,Smartphone,600.37,2,0.0,90.06,2023-04
+96,CA-2023-100096,2023-04-07,2023-04-10,Second Class,CG-1096,Customer 96,Consumer,United States,New York,New York,10001,East,PID-96,Office Supplies,Binders,Binder,561.29,4,0.0,84.19,2023-04
+97,CA-2023-100097,2023-04-08,2023-04-11,Second Class,CG-1097,Customer 97,Consumer,United States,New York,New York,10001,East,PID-97,Technology,Phones,Smartphone,881.06,1,0.1,88.11,2023-04
+98,CA-2023-100098,2023-04-09,2023-04-12,Second Class,CG-1098,Customer 98,Consumer,United States,Dallas,Texas,75001,Central,PID-98,Technology,Phones,Smartphone,309.86,3,0.0,46.48,2023-04
+99,CA-2023-100099,2023-04-10,2023-04-13,Second Class,CG-1099,Customer 99,Consumer,United States,Los Angeles,California,90001,West,PID-99,Technology,Phones,Smartphone,58.75,3,0.2,2.94,2023-04
+100,CA-2023-100100,2023-04-11,2023-04-14,Second Class,CG-1100,Customer 100,Consumer,United States,New York,New York,10001,East,PID-100,Furniture,Chairs,Office Chair,985.02,2,0.2,49.25,2023-04
