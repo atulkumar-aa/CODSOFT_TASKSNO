@@ -1,0 +1,11 @@
+show_id,type,title,director,cast,country,date_added,release_year,rating,duration,listed_in,description
+s1,Movie,Red Notice,Rawson Marshall Thurber,Dwayne Johnson,United States,2021-11-12,2021,PG-13,118 min,Action,An FBI profiler tracks an art thief.
+s2,TV Show,Stranger Things,The Duffer Brothers,Millie Bobby Brown,United States,2016-07-15,2016,TV-14,4 Seasons,Sci-Fi,A group of kids uncover supernatural mysteries.
+s3,Movie,Extraction,Sam Hargrave,Chris Hemsworth,India,2020-04-24,2020,R,117 min,Action,A black-market mercenary rescues a kidnapped boy.
+s4,Movie,The Gray Man,Anthony Russo,Ryan Gosling,United States,2022-07-22,2022,PG-13,129 min,Thriller,A CIA operative is hunted across the globe.
+s5,TV Show,Wednesday,Tim Burton,Jenna Ortega,United States,2022-11-23,2022,TV-14,1 Season,Comedy,Wednesday Addams investigates mysterious crimes.
+s6,Movie,RRR,S. S. Rajamouli,Ram Charan,India,2022-05-20,2022,TV-MA,182 min,Action,Two revolutionaries fight against British rule.
+s7,Movie,Leo,Lokesh Kanagaraj,Vijay,India,2023-11-24,2023,TV-MA,164 min,Action,A café owner is drawn into a criminal conspiracy.
+s8,TV Show,Sacred Games,Anurag Kashyap,Nawazuddin Siddiqui,India,2018-07-06,2018,TV-MA,2 Seasons,Crime,A police officer uncovers a deadly conspiracy.
+s9,Movie,Jawan,Atlee,Shah Rukh Khan,India,2023-11-02,2023,TV-MA,169 min,Action,A man fights corruption with his own methods.
+s10,Movie,Dangal,Nitesh Tiwari,Aamir Khan,India,2017-03-21,2016,PG,161 min,Sports,A wrestler trains his daughters to become champions.s=
